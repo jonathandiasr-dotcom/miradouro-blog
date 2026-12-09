@@ -468,6 +468,7 @@ footer { background: var(--ferro); padding: clamp(36px,4vw,56px) clamp(24px,5vw,
 .ed-stat b{display:block;font-family:var(--f1);font-weight:700;font-size:clamp(24px,2.4vw,34px);line-height:1;color:var(--gold);letter-spacing:-.02em}
 .ed-stat span{display:block;margin-top:7px;font-family:var(--f3);font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:rgba(251,248,242,.6);line-height:1.4}
 .ed-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.ed-play.ed-read{padding:19px 26px;gap:14px}.ed-play.ed-read .ed-arr{transition:transform .25s}.ed-play.ed-read:hover .ed-arr{transform:translateX(4px)}
 .ed-play{position:relative;font-family:var(--f3);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:19px 30px 19px 24px;background:var(--cn);color:#fff;border:0;border-radius:2px;display:inline-flex;align-items:center;gap:14px;cursor:pointer;box-shadow:0 18px 40px rgba(232,17,45,.35);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background .2s}
 .ed-play:hover,.ed-play:focus-visible{background:var(--cn-d);transform:translateY(-2px);box-shadow:0 24px 48px rgba(232,17,45,.45)}
 .ed-play .ic{width:30px;height:30px;border-radius:50%;background:#fff;display:grid;place-items:center}
@@ -595,7 +596,7 @@ body.th-open .cursor,body.th-open .cursor-ring{display:none}
         <div class="ed-stat"><b data-fr="14 %" data-en="14%">14 %</b><span data-fr="du box-office chinois pour Hollywood, contre 36 % en 2018" data-en="of China's box office for Hollywood, down from 36% in 2018">du box-office chinois pour Hollywood, contre 36 % en 2018</span></div>
       </div>
       <div class="ed-cta">
-        <a class="ed-play" id="ed-play" href="articles/14-chine-noir-et-blanc-1-fr.html" style="text-decoration:none"><span class="ic"></span><span data-fr="Lire l'épisode 1" data-en="Read part 1">Lire l'épisode 1</span><small data-fr="7 min" data-en="7 min">7 min</small></a>
+        <a class="ed-play ed-read" id="ed-play" href="articles/14-chine-noir-et-blanc-1-fr.html" style="text-decoration:none"><span data-fr="Lire l'épisode 1" data-en="Read part 1">Lire l'épisode 1</span><small data-fr="7 min de lecture" data-en="7-min read">7 min de lecture</small><svg class="ed-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
         <span class="ed-hint"><span data-fr="Épisode 2 le 15 décembre · épisode 3 le 5 janvier" data-en="Part 2 on 15 December · part 3 on 5 January">Épisode 2 le 15 décembre · épisode 3 le 5 janvier</span></span>
       </div>
       <a class="ed-page" id="ed-page" href="articles/14-chine-noir-et-blanc-fr.html" data-fr="L'introduction du dossier et les trois épisodes →" data-en="The series introduction and all three parts →">L'introduction du dossier et les trois épisodes →</a>
