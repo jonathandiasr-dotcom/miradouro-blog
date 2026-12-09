@@ -2,7 +2,35 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://miradouro.blog/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://miradouro.blog/articles/14-chine-noir-et-blanc-fr.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://miradouro.blog/articles/14-chine-noir-et-blanc-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miradouro.blog/articles/14-china-not-black-and-white-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miradouro.blog/articles/14-chine-noir-et-blanc-fr.html"/>
+  </url>
+  <url>
+    <loc>https://miradouro.blog/articles/14-china-not-black-and-white-en.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://miradouro.blog/articles/14-chine-noir-et-blanc-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miradouro.blog/articles/14-china-not-black-and-white-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miradouro.blog/articles/14-chine-noir-et-blanc-fr.html"/>
+  </url>
+  <url>
+    <loc>https://miradouro.blog/articles/14-chine-noir-et-blanc-1-fr.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://miradouro.blog/articles/14-chine-noir-et-blanc-1-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miradouro.blog/articles/14-china-not-black-and-white-1-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miradouro.blog/articles/14-chine-noir-et-blanc-1-fr.html"/>
+  </url>
+  <url>
+    <loc>https://miradouro.blog/articles/14-china-not-black-and-white-1-en.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://miradouro.blog/articles/14-chine-noir-et-blanc-1-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miradouro.blog/articles/14-china-not-black-and-white-1-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miradouro.blog/articles/14-chine-noir-et-blanc-1-fr.html"/>
   </url>
   <url>
     <loc>https://miradouro.blog/articles/13-chine-vue-dici-fr.html</loc>
