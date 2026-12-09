@@ -365,6 +365,15 @@ main::after{content:"";display:block;clear:both}
  .next:hover .arr{transform:none}
 }
 
+.mira-site-header nav{position:static;padding:0;text-shadow:none;font-size:inherit;letter-spacing:normal;text-transform:none;z-index:auto;color:inherit}
+.hero{margin-top:58px}
+.dbar{top:58px!important}
+.dbar-brand{display:none!important}
+footer.site-foot{background:#18140E;padding:32px 40px;display:flex;align-items:center;justify-content:space-between;gap:24px;text-align:left;border:0;text-transform:none;letter-spacing:normal}
+footer.site-foot .footer-note{font-family:'Cormorant Garamond',Georgia,serif;font-size:13px;color:#9A8C80;font-style:italic;line-height:1.6}
+footer.site-foot .footer-brand{font-family:Fraunces,Georgia,serif;font-size:22px;font-weight:800;color:rgba(251,248,242,.15);letter-spacing:.05em}
+footer.site-foot .footer-brand span{font-style:italic;font-weight:300}
+@media (max-width:720px){footer.site-foot{padding:28px 24px;flex-direction:column;align-items:flex-start;gap:20px}}
 .card.soon,.soon-link{opacity:.55;cursor:default}
 .card.soon .ph{filter:grayscale(1)}
 .next.soon-next{display:block;max-width:var(--col);margin:0 auto;color:var(--creme)}
@@ -373,12 +382,18 @@ a[data-soon]{opacity:.45;pointer-events:none;cursor:default}
 .langsw:hover{opacity:1}
 nav a.home{color:inherit;text-decoration:none}
 </style>
+<link rel="stylesheet" href="../assets/seo-related.css">
+<link rel="stylesheet" href="../assets/site-header.css">
 </head>
 <body>
 <a class="skip" href="#texte">Skip to the text</a>
 <div class="dbar" id="dbar" role="navigation" aria-label="Series navigation"><div class="dbar-in"><a class="dbar-brand" href="/" style="color:inherit;text-decoration:none">Miradouro</a><div class="dbar-where"><span class="dbar-ep">China series</span><span class="dbar-t">China is not black and white</span><span class="dbar-sec" aria-hidden="true"></span></div><ol class="dbar-steps"><li><a href="14-china-not-black-and-white-en.html" aria-current="page" aria-label="Introduction : China is not black and white">Intro</a></li><li><a href="14-china-not-black-and-white-1-en.html" aria-label="Part 1 : The future, in the present tense">1</a></li><li><a  aria-label="Part 2 : Safe, clean, and filmed" aria-disabled="true" data-soon="1" title="Coming soon">2</a></li><li><a  aria-label="Part 3 : What a traveller doesn&#x27;t get to see" aria-disabled="true" data-soon="1" title="Coming soon">3</a></li></ol><button class="dbar-toc" type="button" aria-expanded="false" aria-controls="sommaire">Contents<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></div><div class="dbar-prog" aria-hidden="true"><i></i></div></div>
 <div class="toc" id="sommaire" hidden tabindex="-1" role="region" aria-label="Series contents"><p class="h">China series</p><ol><li><a class="ep" href="14-china-not-black-and-white-en.html" aria-current="page"><span class="n">Introduction<span class="cur">you are here</span></span><span class="t">China is not black and white</span></a></li><li><a class="ep" href="14-china-not-black-and-white-1-en.html"><span class="n">Part 1</span><span class="t">The future, in the present tense</span></a></li><li><a class="ep"  aria-disabled="true" data-soon="1" title="Coming soon"><span class="n">Part 2</span><span class="t">Safe, clean, and filmed</span></a></li><li><a class="ep"  aria-disabled="true" data-soon="1" title="Coming soon"><span class="n">Part 3</span><span class="t">What a traveller doesn't get to see</span></a></li></ol></div>
-<nav><a class="home" href="/"><b>Miradouro</b></a><span>European tech, seen from Lisbon</span><a class="langsw" href="14-chine-noir-et-blanc-fr.html" hreflang="fr" lang="fr">FR</a></nav>
+<header class="mira-site-header">
+  <a class="mira-site-logo" href="/" aria-label="Miradouro, home">Mira<em>douro</em></a>
+  <nav class="mira-site-nav" aria-label="Main navigation"><a href="/#articles">Analysis</a><a href="/miradouro-map-en.html">The map</a><a href="/#about">About</a></nav>
+  <div class="mira-site-lang" aria-label="Choose language"><a href="14-chine-noir-et-blanc-fr.html" hreflang="fr" lang="fr">FR</a><a href="14-china-not-black-and-white-en.html" hreflang="en" lang="en" aria-current="page">EN</a></div>
+</header>
 
 <header class="hero">
  <div class="txt">
@@ -417,7 +432,18 @@ nav a.home{color:inherit;text-decoration:none}
  <p style="margin-top:18px;color:var(--muted)">Photos: Jonathan, 23 October to 8 November 2026, unless stated otherwise. What Miguel and the people we met said is reported as they told it to us.</p>
 </section>
 
-<footer>Miradouro · This is what I see from here. Tell me what you think.</footer>
+<section class="seo-related" aria-label="Read next">
+  <div class="seo-related__inner">
+    <p class="seo-related__eyebrow">Continue on Miradouro</p>
+    <h2 class="seo-related__title">Read next</h2>
+    <div class="seo-related__grid">
+      <a class="seo-related__link" href="13-china-seen-from-here-en.html"><span>China, seen from here: the film before the trip</span><span class="seo-related__arrow" aria-hidden="true">→</span></a>
+      <a class="seo-related__link" href="12-juniors-ai-en.html"><span>Juniors and AI: how do you learn the job?</span><span class="seo-related__arrow" aria-hidden="true">→</span></a>
+      <a class="seo-related__link" href="after-money-elon-musk-en-v5.html"><span>After money: how many hours is the world still worth?</span><span class="seo-related__arrow" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+<footer class="site-foot"><div class="footer-note">Miradouro · European tech, seen from Lisbon · Sourced data and field observations · December 2026</div><div class="footer-brand">MIRA<span>DOURO</span></div></footer>
 <script>(function(){var b=document.querySelector('.hero .bg');if(!b)return;if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){b.style.filter='none';b.style.transform='none';return;}setTimeout(function(){b.style.transition='filter 2.8s ease, transform 6s ease';b.style.filter='grayscale(0)';b.style.transform='scale(1)';},1300);})();</script>
 <script>(function(){
 var d=document,b=d.body,K='miradouro-chine-modifs';
